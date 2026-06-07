@@ -1,0 +1,10 @@
+package xslt;
+import javax.xml.transform.*;
+import javax.xml.transform.stream.*;
+public class XsltXml {
+
+	public static void main(String[] args) {
+
+	}
+
+}

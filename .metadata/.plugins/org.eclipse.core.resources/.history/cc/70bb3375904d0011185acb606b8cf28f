@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="a.xsl"?>
+<club>
+<memberes id="cl-1">
+<membere>
+<nom>alaa</nom>
+<prenom>ski</prenom>
+<age>21</age>
+</membere>
+<membere>
+<nom>akram</nom>
+<prenom>constantine</prenom>
+<age>23</age>
+</membere>
+</memberes>
+<memberes id="cl-2">
+<membere>
+<nom>hocine</nom>
+<prenom>skikda</prenom>
+<age>24</age>
+</membere>
+<membere>
+<nom>mineur</nom>
+<prenom>sko</prenom>
+<age>17</age>
+</membere>
+</memberes>
+</club>

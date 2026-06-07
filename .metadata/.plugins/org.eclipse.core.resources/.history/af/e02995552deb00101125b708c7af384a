@@ -1,0 +1,13 @@
+package web;
+import java.io.*;
+import jakarta.servlet.*;
+import jakarta.servlet.http.*;
+
+public class Webpp extends HttpServlet{
+	public void doGet(HttpServletRequest request,HttpServletResponse response)throws ServletException,IOException
+	{
+		response.setContentType("text/html");
+		PrintWriter out=response.getWriter();
+		out.println("<h1>hello world</h1><br><p>alaa</p>");
+	}
+}

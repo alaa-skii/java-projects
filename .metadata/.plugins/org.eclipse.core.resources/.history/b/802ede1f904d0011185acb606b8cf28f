@@ -1,0 +1,24 @@
+package xslt;
+import javax.xml.transform.*;
+import javax.xml.transform.stream.*;
+public class XsltXml {
+
+	public static void main(String[] args) {
+
+		TransformerFactory factory=TransformerFactory.newInstance();
+		Source xsl=new StreamSource("a.xsl");
+		Source xml=new StreamSource("a.xml");
+		Result out=new StreamResult("a.html");
+		
+		try {
+			Transformer transformer=factory.newTransformer(xsl);//build transformer transform xml to html with xsl roles
+			
+			
+		} catch (TransformerConfigurationException e) {
+			
+			e.printStackTrace();
+		}
+		
+	}
+
+}

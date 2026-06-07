@@ -1,0 +1,23 @@
+import javax.swing.*;
+import java.awt.*;
+import java.io.*;
+public class ShutDown {
+
+	public static void main(String[] args) {
+		JFrame frame=new JFrame();
+		frame.setLayout(null);
+		frame.setSize(new Dimension(600,600));
+		frame.setResizable(false);
+	JButton shutDown=new JButton("shut down");
+	shutDown.setBounds(0,200,100,40);
+		frame.add(shutDown);
+		JButton restart=new JButton("restart");
+		restart.setBounds(300,200,100,40);
+		frame.add(restart);
+		
+		
+		frame.setVisible(true);
+	
+	}
+
+}
